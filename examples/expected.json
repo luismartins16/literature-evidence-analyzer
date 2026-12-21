@@ -1,0 +1,17 @@
+{
+  "simulated": true,
+  "provider": "mock",
+  "expected_pages": 6,
+  "values": {
+    "title": "SIMULATED Fictional Wearable Assessment Study",
+    "authors": "Fictional Example Group",
+    "year": "2026",
+    "participants": "40",
+    "sensor_types": "synthetic inertial signals",
+    "validation": "subject-wise split in a fictional toy experiment",
+    "performance_metrics": "toy classifier; subject-wise split; accuracy=81%",
+    "author_limitations": "fictional fixture; no real experimental validation",
+    "doi": "Not reported"
+  },
+  "note": "Golden fixture assertions, not a model benchmark or scientific result."
+}

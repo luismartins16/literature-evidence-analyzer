@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "literature-evidence-analyzer"
+version = "0.1.0"
+description = "Experimental scientific evidence extraction pipeline with a deterministic offline demonstration"
+readme = "README.md"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+# A license is intentionally not asserted. See LICENSE_DECISION.md.
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["src*", "config*", "ui*", "scripts*", "examples*"]
+exclude = ["tests*", "data*", "demo-output*"]
+
+[tool.setuptools.package-data]
+config = ["extraction_prompts/*.txt"]
+examples = ["*.md", "*.json"]
+
+# The Streamlit UI and fictional files are run from a source checkout.
+# No claim is made that an installed wheel includes a standalone app distribution.
